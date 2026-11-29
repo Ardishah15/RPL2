@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+
+    <header class="site-header">
+      <nav class="navbar">
+        <!-- IDENTITAS WEBSITE -->
+        <a href="#beranda" class="brand">
+          <div class="brand-logos">
+            <img src="images/logo-perhubungan.png" alt="Logo Perhubungan" />
+            <img src="images/logo-hubla.png" alt="Logo Perhubungan Laut" />
+          </div>
+
+          <div class="brand-text">
+            <h1>
+              <span class="maritim">maritim</span><span class="hub">hub</span>
+            </h1>
+            <p>DIREKTORAT JENDERAL PERHUBUNGAN LAUT</p>
+          </div>
+        </a>
+
+        <!-- MENU HP -->
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <!-- MENU NAVIGASI -->
+        <ul class="nav-menu" id="navMenu">
+          <span class="nav-indicator"></span>
+
+          <li>
+            <a href="#beranda" class="nav-link active">Beranda</a>
+          </li>
+
+          <li>
+            <a href="#informasi" class="nav-link">Informasi</a>
+          </li>
+
+          <li>
+            <a href="#bantuan" class="nav-link">Bantuan</a>
+          </li>
+        </ul>
+
+        <!-- TOMBOL MASUK -->
+        <a href="masuk.html" class="btn-masuk">
+          <span>Masuk</span>
+          <span class="login-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- BERANDA / SLIDESHOW -->
+    <section class="hero" id="beranda">
+      <div class="slide active">
+        <img src="images/foto-1.jpg" alt="Foto pertama" />
+      </div>
+
+      <div class="slide">
+        <img src="images/foto-2.jpg" alt="Foto kedua" />
+      </div>
+
+      <div class="slide">
+        <img src="images/foto-3.jpg" alt="Foto ketiga" />
+      </div>
+
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+        <h4>SELAMAT DATANG</h4>
+        <h1>
+          Kantor Kesyahbandaran dan Otoritas Pelabuhan <br />Kelas III Tanjung
+          Wangi
+        </h1>
+        <p>Tuliskan deskripsi singkat mengenai website pada bagian ini.</p>
+        <a href="#informasi" class="btn-jelajahi"> Jelajahi Website </a>
+      </div>
+
+      <div class="dots">
+        <span class="dot active" onclick="showSlide(0)"></span>
+        <span class="dot" onclick="showSlide(1)"></span>
+        <span class="dot" onclick="showSlide(2)"></span>
+      </div>
+    </section>
+
+    <!-- INFORMASI -->
+    <section class="informasi" id="informasi">
+      <div class="judul-section">
+        <h4>INFORMASI</h4>
+        <h2>Visi dan Misi</h2>
+        <p>Mengenal arah dan tujuan organisasi kami.</p>
+      </div>
+
+      <div class="informasi-container">
+        <!-- KARTU VISI -->
+        <div class="card reveal-card">
+          <h3>Visi</h3>
+
+          <p>
+            Terwujudnya penyelenggaraan transportasi laut nasional yang efektif,
+            efisien dan berdaya saing serta memberikan nilai tambah sebagai
+            infrastruktur dan tulang punggung kehidupan berbangsa dan bernegara.
+          </p>
+        </div>
+
+        <!-- KARTU MISI -->
+        <div class="card reveal-card">
+          <h3>Misi</h3>
+
+          <ol class="misi-list">
+            <li>
+              Menyelenggarakan kegiatan angkutan di perairan untuk memperlancar
+              perpindahan orang dan/atau barang secara selamat, aman, cepat,
+              lancar, tertib, teratur, nyaman dan berdaya guna.
+            </li>
+
+            <li>
+              Menyelenggarakan kegiatan kepelabuhanan yang andal dan
+              berkemampuan tinggi, efisien serta berdaya saing global untuk
+              menunjang pembangunan nasional dan daerah.
+            </li>
+
+            <li>
+              Menyelenggarakan keselamatan dan keamanan angkutan perairan dan
+              pelabuhan.
+            </li>
+
+            <li>
+              Menyelenggarakan perlindungan lingkungan maritim di perairan
+              nusantara.
+            </li>
+
+            <li>
+              Melaksanakan konsolidasi peran masyarakat, dunia usaha dan
+              pemerintah melalui restrukturisasi dan reformasi peraturan.
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANTUAN -->
+    <section class="bantuan" id="bantuan">
+      <div class="judul-section">
+        <h4>PUSAT INFORMASI</h4>
+        <h2>Bantuan</h2>
+        <p>Informasi bantuan dan panduan penggunaan website.</p>
+      </div>
+
+      <div class="bantuan-box">
+        <div class="icon-bantuan">?</div>
+        <h3>Butuh Bantuan?</h3>
+        <p>
+          <!-- Isi informasi bantuan di sini -->
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        &copy; <span id="tahun"></span> Kantor Kesyahbandaran dan Otoritas
+        Pelabuhan Kelas III Tanjung Wangi. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
